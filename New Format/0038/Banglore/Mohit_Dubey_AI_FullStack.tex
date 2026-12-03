@@ -1,0 +1,146 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.5in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+% Bullet list formatting
+\setlist[itemize]{leftmargin=1.2em, itemsep=1pt, topsep=2pt, parsep=0pt}
+
+% Custom commands
+\newcommand{\role}[4]{%
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}\vspace{1pt}%
+}
+\newcommand{\project}[2]{%
+  \textbf{#1} \hfill \textit{\small #2}\vspace{1pt}%
+}
+\newcommand{\skillline}[2]{\textbf{#1:} #2\par\vspace{2pt}}
+
+\begin{document}
+
+% ---------- Header ----------
+\begin{center}
+  {\Huge\bfseries Mohit Dubey}\\[4pt]
+  {\large AI Full Stack Engineer}\\[4pt]
+  Bengaluru, India \textbar{} +91-9074923087 \textbar{}
+  \href{mailto:mohitdubey0038@gmail.com}{mohitdubey0038@gmail.com}\\[2pt]
+  \href{https://www.linkedin.com/in/mohit-dubey-037/}{linkedin.com/in/mohitdubey037} \textbar{}
+  \href{https://leetcode.com/u/mohitdubey037/}{leetcode.com/mohitdubey}
+\end{center}
+
+% ---------- Experience ----------
+\section{Work Experience}
+
+\role{Publicis Sapient}{June 2025 -- Present}{Software Engineer}{}
+\begin{itemize}
+
+  \item Architected an end-to-end multi-agent AI system using \textbf{LangChain} and \textbf{LangGraph} for customer support and automated office document generation, including PPTX and Word files, integrating specialized agents and tool-calling workflows to automate 3+ business use cases.
+  \item Designed and implemented an enterprise-grade \textbf{RAG} architecture using hybrid retrieval, vector search, and contextual document processing, improving retrieval relevance by 12\% across internal evaluation datasets.
+  \item Developed \textbf{MCP} server-client orchestration for custom database tools and implemented AI security guardrails to mitigate prompt injection and data poisoning, validate tool execution, and enforce controlled LLM interactions across multiple tool workflows.
+  \item Fine-tuned the \textbf{Qwen} 3B-class model using \textbf{Unsloth}, \textbf{QLoRA}, and \textbf{GRPO}-based reinforcement learning, improving task-specific evaluation scores by 12\% through iterative training and benchmarking.
+  \item Built and optimized LLM inference through quantization and performance tuning, deploying models with \textbf{MLflow}, \textbf{Ray Serve}, and \textbf{vLLM} on NVIDIA RTX 6000 GPUs to improve throughput, reduce memory consumption, and support scalable model serving.
+  \item Built data-processing pipelines with \textbf{Pandas} to clean, transform, and chunk large datasets, and indexed them in \textbf{OpenSearch} to power fast keyword and vector (hybrid) search for retrieval workflows.
+\end{itemize}
+
+\vspace{4pt}
+\role{Deqode}{Aug 2023 -- May 2025}{Software Engineer}{}
+\begin{itemize}
+
+  \item Engineered \textbf{RAG} pipelines using \textbf{PostgreSQL}, \textbf{pgvector}, and hybrid retrieval strategies, improving document retrieval relevance by 12\% through optimized chunking, embedding selection, and similarity search.
+  \item Developed Generative AI and Agentic AI solutions using \textbf{LangChain} and \textbf{LangGraph}, implementing multi-agent orchestration and tool-calling workflows for customer support and automated document generation across 3+ business use cases.
+  \item Optimized LLM inference using \textbf{vLLM} and model quantization techniques, reducing GPU memory consumption by 25\% while maintaining task quality across model benchmarking workloads.
+  \item Developed \textbf{DSPy}-based optimization workflows to systematically improve prompts and retrieval-augmented generation pipelines, increasing answer quality by 10\% on internal evaluation datasets.
+  \item Built LLM evaluation pipelines using BLEU, ROUGE, response quality, time-to-first-token, throughput, and resource utilization metrics to compare model configurations and guide performance optimization.
+
+\end{itemize}
+
+\vspace{4pt}
+\role{Shiv Technolabs}{Feb 2023 -- July 2023}{Software Engineer}{}
+\begin{itemize}
+  \item \textbf{Leveraged deep knowledge of browser internals} to optimize performance, systematically reducing reflow, repaint, and bundle sizes to achieve significant improvements in Core Web Vitals.
+  \item \textbf{Implemented advanced state management} patterns across complex application workflows using MobX and modern ES6+ JavaScript features for predictable data flow.
+  \item \textbf{Led frontend performance audits} analyzing JS engines compilation behaviors and execution contexts to eliminate memory leaks and runtime bottlenecks.
+  \item Orchestrated the transition to \textbf{Next.js} methodologies, integrating \textbf{RESTful APIs} to achieve seamless data transfer across platforms, which decreased website bounce rate by \textbf{15\%} and grew traffic.
+  \item Built Aadhaar-Voter ID linking UI in React, \textbf{scaling to handle high-traffic production loads} with resilient, reusable components.
+  \item Migrated \textbf{Redux} to modular \textbf{RTK} slices + RTK Query, reducing API overfetching by 78\%.
+  \item Developed editable virtualized grid (1M+ rows) using \textbf{react-window}, with smooth scroll and memoization.
+  \item Implemented \textbf{keyboard navigation}, focus management, ARIA roles, and screen reader support using semantic HTML.
+  \item Built schema-to-React renderer supporting \textbf{dynamic layouts}, conditional fields, async data bindings, and versioned JSON configs; cut UI rollout time.
+\end{itemize}
+
+\vspace{4pt}
+\role{Sourcebae}{May 2021 -- Jan 2023}{Software Engineer}{}
+\begin{itemize}
+  \item Built full-stack applications with \textbf{React}, \textbf{TypeScript}, and \textbf{NestJS}, shipping REST API backends backed by \textbf{PostgreSQL} and \textbf{MongoDB} serving 100K+ users with sub-100ms p99 latency via Redis caching.
+  \item Designed a reusable \textbf{TypeScript} component library with centralized state management, cutting feature delivery time by 40\% across 5 concurrent product teams.
+  \item Built a \textbf{reusable, highly configurable table component} adopted across 15+ modules, improving consistency and reducing maintenance overhead.
+  \item Implemented \textbf{performance-optimization} techniques such as \textbf{code-splitting, lazy loading, and dynamic imports} to reduce \textbf{JavaScript bundle size} and improve time to interactive (TTI).
+  \item Engineered scalable \textbf{Frontend Architecture} using \textbf{React.js}, \textbf{Next.js}, and micro-frontends, optimizing platform performance by \textbf{60\%} and securing workflows using \textbf{OAuth2} authentication protocols.
+\end{itemize}
+
+% ---------- Projects ----------
+\section{Projects --- Publicis Sapient}
+
+\project{VELTRIX --- Multimodal AI Generation Platform}{PyTorch, CUDA, GRPO, QLoRA, vLLM, Huggingface, Unsloth, MLflow}
+\begin{itemize}
+  \item Fine-tuned open-source generative models using GRPO-based reinforcement learning with custom reward functions for human preference alignment, improving prompt-adherence by 38\% over SFT-only baselines.
+  \item Built self-hosted vLLM inference stack on Kubernetes with GPU-aware scheduling, handling 500+ concurrent generation requests at p99 latency under 4s without any managed cloud ML service.
+  \item Designed TypeScript/Node.js orchestration layer with async job queues and model-load balancing across backends; tracked 20+ fine-tuning runs with MLflow for reproducible experiment management.
+\end{itemize}
+
+\vspace{4pt}
+\project{HedgeMind --- Real-Time Financial Intelligence Platform}{Python, LangChain, LangGraph, Kafka, Spark, Databricks, Airflow, FastAPI}
+\begin{itemize}
+  \item Built a hybrid RAG system combining dense retrieval (FAISS/Pinecone) with BM25 sparse search using LangChain, reducing hallucinations by 68\% and achieving sub-300ms query latency across 500K+ financial documents.
+  \item Designed a LangGraph multi-agent system where agents detect retrieval failures and reroute autonomously --- improving financial entity extraction F1 from 0.71 to 0.89.
+  \item Architected Kafka + Spark Structured Streaming pipeline on Databricks Delta Lake with Airflow DAGs triggering LLM retraining on market drift, with BigQuery as the analytics sink.
+\end{itemize}
+
+% ---------- Education ----------
+\section{Education}
+
+\textbf{Rajiv Gandhi Proudyogiki Vishwavidyalaya} \hfill Bhopal, India\\
+\textit{Bachelor of Engineering (Honours) --- Information Technology; GPA: 7.75} \hfill \textit{August 2016 -- May 2020}
+
+% ---------- Achievements ----------
+\section{Achievements \& Research}
+
+\textbf{Research Paper Implementations \& Reproductions}
+\begin{itemize}
+  \item \textbf{GEPA (Genetic-Pareto Prompt Optimization)} --- Implemented the GEPA prompt optimization framework for iterative prompt evolution and automated evaluation, optimizing LLM prompts against task-specific objectives and improving downstream task performance.
+  \item \textbf{Stealing Reasoning Traces from Proprietary LLM APIs} --- Implemented a reasoning-trace distillation pipeline to extract high-quality reasoning supervision from proprietary LLM APIs and use it to fine-tune smaller language models for niche, task-specific use cases.
+  \item \textbf{StyleGAN} --- Re-implemented progressive growing and style-mixing in PyTorch with custom CUDA kernels; achieved FID scores within 3\% of the original paper on domain-adapted datasets.
+\end{itemize}
+
+% ---------- Skills ----------
+\section{Technical Skills}
+
+\skillline{LLMs \& Agents}{LangChain, LangGraph, CrewAI, Google ADK, LlamaIndex, Hugging Face Transformers, OpenAI API, Ollama, vLLM, TensorRT-LLM, MCP Servers, Agent Orchestration, RAG Systems, Prompt Engineering}
+\skillline{Training \& Optimization}{LLM Fine-Tuning (SFT, QLoRA, LoRA, PEFT), RLHF, GRPO, DeepSpeed, FSDP, Distributed Training, CUDA, Model Quantization (INT8, NF4)}
+\skillline{ML \& Deep Learning}{PyTorch, TensorFlow, scikit-learn, XGBoost, Classical ML, Feature Engineering, Model Optimization}
+\skillline{Data Engineering}{Apache Spark (PySpark, Spark SQL), Databricks, Delta Lake, Kafka, Airflow, BigQuery, ETL/ELT, Feature Store (Feast)}
+\skillline{MLOps \& Infrastructure}{MLflow, Kubeflow, Kubernetes, Docker, Terraform, CI/CD Pipelines, Model Monitoring, Drift Detection, A/B Testing}
+\skillline{Cloud}{AWS (SageMaker, EKS, Lambda, S3), GCP (Vertex AI, GKE, Dataproc, BigQuery)}
+\skillline{Backend Engineering}{Python, FastAPI, Go, TypeScript, REST APIs, gRPC, Microservices, WebSocket, Redis, n8n}
+\skillline{Databases \& Vector Stores}{PostgreSQL, MongoDB, Redis, Qdrant, Milvus, Weaviate, Chroma, SQL}
+\skillline{Frameworks}{ReactJS, Redux, Next.js, SCSS, MaterialUI, ExpressJS, Jest, RTL, Enzyme}
+\skillline{Tools}{Azure, Docker, Webpack, Git/GitHub, Postman, Swagger, Figma, Sequelize ORM, Firebase}
+\skillline{Coursework}{System Design, Database Management Systems, Data Structures and Algorithms, Object Oriented Programming}
+\skillline{Other}{RESTful Web Services, Agile methodologies, Integration testing, micro frontends}
+
+\end{document}
